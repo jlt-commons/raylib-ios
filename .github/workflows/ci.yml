@@ -64,7 +64,7 @@ env:
   # jolt is the runtime this project actually ships on, and jlt-commons/ci-builds
   # dispatches this workflow with a jolt-version input to test the whole fleet
   # against a candidate release before it lands anywhere.
-  JOLT_VERSION: ${{ inputs.jolt-version || '0.8.32' }}
+  JOLT_VERSION: ${{ inputs.jolt-version || '0.8.33' }}
   CLOJURE_VERSION: 1.12.6.1673
   CLJ_KONDO_VERSION: ${{ inputs.clj-kondo-version || '2026.08.04' }}
   SHELLCHECK_VERSION: v0.9.0
